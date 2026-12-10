@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>i-CON Store | Official WhatsApp Order Link</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Poppins & Manjari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'Manjari', 'sans-serif'],
+                        ml: ['Manjari', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#064e3b',   // Deep Emerald
+                            primary: '#059669', // Emerald 600
+                            light: '#ecfdf5',  // Soft Emerald Tint
+                            accent: '#f59e0b', // Amber Gold
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #e5e7eb;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        @keyframes slideUp {
+            from { transform: translateY(100%); }
+            to { transform: translateY(0); }
+        }
+        .animate-slide-up {
+            animation: slideUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @keyframes pulseGlow {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        .animate-pulse-slow {
+            animation: pulseGlow 2.2s infinite;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased flex justify-center min-h-screen">
+
+    <!-- Mobile App Viewport Container -->
+    <div class="w-full max-w-md bg-white min-h-screen shadow-2xl relative flex flex-col pb-28">
+        
+        <!-- Top Demo Indicator Bar -->
+        <div class="bg-amber-50 border-b border-amber-200/80 px-4 py-1.5 flex items-center justify-between text-[11px] text-amber-900">
+            <span class="font-semibold flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse-slow"></span>
+                i-CON Store Live Demo
+            </span>
+            <span class="font-ml font-bold text-amber-800">ഓർഡർ ചെയ്ത് നോക്കൂ 👇</span>
+        </div>
+
+        <!-- Store Header Banner -->
+        <header class="bg-gradient-to-br from-[#064e3b] via-[#046c4e] to-[#059669] text-white p-5 rounded-b-3xl shadow-lg relative overflow-hidden">
+            <!-- Decorative Glass Circles -->
+            <div class="absolute -right-8 -top-8 w-32 h-32 rounded-full bg-white/10 pointer-events-none"></div>
+            <div class="absolute -left-10 -bottom-10 w-28 h-28 rounded-full bg-emerald-300/10 pointer-events-none"></div>
+
+            <div class="flex items-center gap-4 relative z-10">
+                <!-- Store Logo Box -->
+                <div class="w-16 h-16 rounded-2xl bg-white text-[#064e3b] flex flex-col items-center justify-center shadow-lg shrink-0 border-2 border-emerald-200">
+                    <span class="text-xl font-extrabold tracking-tighter leading-none text-[#064e3b]">i-CON</span>
+                    <span class="text-[9px] font-bold tracking-widest uppercase mt-0.5 text-[#059669]">STORE</span>
+                </div>
+
+                <!-- Store Details -->
+                <div class="flex-1 min-w-0">
+                    <div class="flex items-center gap-1.5">
+                        <h1 class="text-lg font-bold leading-tight tracking-tight truncate" id="header-store-name">i-CON Store</h1>
+                        <i class="fa-solid fa-circle-check text-emerald-300 text-sm shrink-0" title="Verified Seller"></i>
+                    </div>
+                    <p class="font-ml text-emerald-100 text-xs mt-0.5 truncate">ഐക്കൺ സ്റ്റോർ • Fashion • Watches • Gadgets • Beauty</p>
+                    
+                    <div class="flex flex-wrap items-center gap-2 mt-2.5 text-[11px] text-emerald-50">
+                        <span class="bg-white/15 backdrop-blur-xs px-2.5 py-0.5 rounded-full flex items-center gap-1">
+                            <i class="fa-solid fa-bolt text-amber-300"></i> Instant WhatsApp Bill
+                        </span>
+                        <span class="bg-white/15 backdrop-blur-xs px-2.5 py-0.5 rounded-full flex items-center gap-1">
+                            <i class="fa-solid fa-truck-fast text-emerald-300"></i> All India Shipping
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Category Filter Pills -->
+        <div class="px-4 pt-4 pb-2 sticky top-0 bg-white/95 backdrop-blur-xs z-20 border-b border-gray-100">
+            <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1" id="category-tabs">
+                <button onclick="filterCategory('all', this)" class="cat-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-[#064e3b] text-white shadow-xs transition whitespace-nowrap">
+                    All (എല്ലാം)
+                </button>
+                <button onclick="filterCategory('dresses', this)" class="cat-btn px-4 py-1.5 rounded-full text-xs font-medium bg-gray-100 text-gray-600 hover:bg-gray-200 transition whitespace-nowrap">
+                    👗 Dresses
+                </button>
+                <button onclick="filterCategory('watches', this)" class="cat-btn px-4 py-1.5 rounded-full text-xs font-medium bg-gray-100 text-gray-600 hover:bg-gray-200 transition whitespace-nowrap">
+                    ⌚ Watches
+                </button>
+                <button onclick="filterCategory('gadgets', this)" class="cat-btn px-4 py-1.5 rounded-full text-xs font-medium bg-gray-100 text-gray-600 hover:bg-gray-200 transition whitespace-nowrap">
+                    🎧 Gadgets
+                </button>
+                <button onclick="filterCategory('beauty', this)" class="cat-btn px-4 py-1.5 rounded-full text-xs font-medium bg-gray-100 text-gray-600 hover:bg-gray-200 transition whitespace-nowrap">
+                    ✨ Beauty
+                </button>
+            </div>
+        </div>
+
+        <!-- Product Section Header -->
+        <div class="px-4 pt-3 pb-2 flex items-center justify-between">
+            <h2 class="text-xs font-bold text-gray-500 uppercase tracking-wider">Featured Catalog</h2>
+            <span class="text-xs text-emerald-700 font-ml font-bold">ആവശ്യമുള്ളവ + ADD ചെയ്യുക</span>
+        </div>
+
+        <!-- Product Grid / Cards Container -->
+        <main class="px-4 space-y-3 flex-1" id="product-list">
+            <!-- Products injected dynamically from PRODUCTS config -->
+        </main>
+
+        <!-- Subtle Footer Branding -->
+        <footer class="mt-8 px-4 text-center">
+            <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-100 text-gray-500 text-[11px]">
+                <i class="fa-brands fa-whatsapp text-[#059669] text-sm"></i>
+                <span>Powered by <strong>i-CON Digital</strong> • 1-Page Order Link</span>
+            </div>
+        </footer>
+
+        <!-- Floating Bottom Cart Bar -->
+        <div id="bottom-cart-bar" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto p-4 z-30 transform translate-y-full transition-transform duration-300 pointer-events-none">
+            <div class="bg-[#064e3b] text-white rounded-2xl p-3.5 shadow-2xl flex items-center justify-between pointer-events-auto border border-emerald-700/80">
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-xl bg-emerald-800/90 flex items-center justify-center relative border border-emerald-600/40">
+                        <i class="fa-solid fa-bag-shopping text-emerald-300 text-lg"></i>
+                        <span id="cart-badge-count" class="absolute -top-1.5 -right-1.5 bg-amber-400 text-gray-900 text-[11px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center shadow">0</span>
+                    </div>
+                    <div>
+                        <p class="text-[10px] text-emerald-200 uppercase tracking-wider font-semibold">Cart Subtotal</p>
+                        <p class="text-lg font-bold leading-none mt-0.5">₹<span id="cart-total-amount">0</span></p>
+                    </div>
+                </div>
+
+                <button onclick="openCheckoutModal()" class="bg-[#059669] hover:bg-emerald-500 active:scale-95 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-lg flex items-center gap-2 transition">
+                    <span>Proceed to Order</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Slide-Up Checkout & Live Bill Preview Modal -->
+        <div id="checkout-modal" class="fixed inset-0 z-50 hidden">
+            <!-- Dark Backdrop -->
+            <div onclick="closeCheckoutModal()" class="absolute inset-0 bg-black/60 backdrop-blur-xs transition-opacity"></div>
+            
+            <!-- Modal Bottom Sheet -->
+            <div class="absolute bottom-0 left-0 right-0 max-w-md mx-auto bg-white rounded-t-3xl max-h-[92vh] flex flex-col animate-slide-up shadow-2xl">
+                
+                <!-- Modal Header -->
+                <div class="px-5 py-4 border-b border-gray-100 flex items-center justify-between shrink-0">
+                    <div>
+                        <h3 class="text-base font-bold text-gray-900">Delivery & Instant Bill</h3>
+                        <p class="text-xs text-gray-500 font-ml">വിലാസം നൽകി വാട്സ്ആപ്പിലേക്ക് ഓർഡർ അയക്കൂ</p>
+                    </div>
+                    <button onclick="closeCheckoutModal()" class="w-8 h-8 rounded-full bg-gray-100 text-gray-500 hover:bg-gray-200 flex items-center justify-center transition">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <!-- Scrollable Content -->
+                <div class="p-5 overflow-y-auto space-y-5 flex-1">
+                    
+                    <!-- Delivery Option Toggle -->
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Delivery Option</label>
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button type="button" id="btn-home-delivery" onclick="setDeliveryType('delivery')" class="p-3 rounded-xl border-2 border-[#059669] bg-[#ecfdf5] text-left transition">
+                                <div class="flex items-center justify-between">
+                                    <i class="fa-solid fa-truck-fast text-[#059669]"></i>
+                                    <span class="text-xs font-bold text-[#064e3b]">+₹60</span>
+                                </div>
+                                <p class="text-xs font-bold text-gray-900 mt-1.5">Home Delivery</p>
+                                <p class="text-[11px] text-gray-500 font-ml">കൊറിയർ / ഹോം ഡെലിവറി</p>
+                            </button>
+
+                            <button type="button" id="btn-store-pickup" onclick="setDeliveryType('pickup')" class="p-3 rounded-xl border-2 border-gray-200 bg-white text-left transition">
+                                <div class="flex items-center justify-between">
+                                    <i class="fa-solid fa-store text-gray-400"></i>
+                                    <span class="text-xs font-bold text-[#059669]">FREE</span>
+                                </div>
+                                <p class="text-xs font-bold text-gray-900 mt-1.5">Store Pickup</p>
+                                <p class="text-[11px] text-gray-500 font-ml">നേരിട്ട് വന്ന് വാങ്ങാം</p>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Customer Details Inputs -->
+                    <div class="space-y-3">
+                        <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider">Customer Details</label>
+                        
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <input type="text" id="cust-name" oninput="updateLiveBill()" placeholder="Your Name (പേര്)*" class="w-full px-3.5 py-2.5 text-sm bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:border-[#059669] focus:bg-white transition">
+                            
+                            <input type="tel" id="cust-phone" oninput="updateLiveBill()" placeholder="Phone (ഫോൺ)*" class="w-full px-3.5 py-2.5 text-sm bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:border-[#059669] focus:bg-white transition">
+                        </div>
+
+                        <div id="address-fields" class="space-y-2.5">
+                            <textarea id="cust-address" oninput="updateLiveBill()" rows="2" placeholder="Full Address / House Name / Landmark (പൂർണ്ണ വിലാസം)*" class="w-full px-3.5 py-2.5 text-sm bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:border-[#059669] focus:bg-white transition"></textarea>
+                            
+                            <input type="text" id="cust-pincode" oninput="updateLiveBill()" maxlength="6" placeholder="Pincode (പിൻകോഡ്) e.g. 673572" class="w-full px-3.5 py-2.5 text-sm bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:border-[#059669] focus:bg-white transition">
+                        </div>
+                    </div>
+
+                    <!-- Real-time WhatsApp Bill Preview -->
+                    <div>
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-xs font-bold text-gray-700 uppercase tracking-wider flex items-center gap-1.5">
+                                <i class="fa-brands fa-whatsapp text-[#059669] text-sm"></i> Live WhatsApp Bill Preview
+                            </span>
+                            <button type="button" onclick="copyBillText()" class="text-xs text-[#059669] font-semibold hover:underline flex items-center gap-1">
+                                <i class="fa-regular fa-copy"></i> Copy Bill
+                            </button>
+                        </div>
+                        
+                        <div class="bg-[#e7ffdb] border border-[#c6f0b2] rounded-2xl p-3.5 text-xs font-mono text-gray-800 whitespace-pre-wrap leading-relaxed shadow-inner" id="whatsapp-bill-preview">
+                            <!-- Live bill renders here -->
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Sticky Send Button -->
+                <div class="p-4 border-t border-gray-100 bg-gray-50 rounded-b-3xl shrink-0">
+                    <button type="button" onclick="sendOrderOnWhatsApp()" class="w-full bg-[#25D366] hover:bg-[#20bd5a] active:scale-[0.99] text-white font-bold py-3.5 px-5 rounded-xl shadow-lg shadow-emerald-200 flex items-center justify-center gap-2.5 text-sm transition">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>Confirm & Send on WhatsApp</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Custom Toast Notification -->
+        <div id="toast-msg" class="fixed top-5 left-1/2 transform -translate-x-1/2 z-[60] bg-gray-900 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-xl opacity-0 pointer-events-none transition-opacity duration-300 flex items-center gap-2 whitespace-nowrap">
+            <i class="fa-solid fa-circle-info text-amber-400"></i>
+            <span id="toast-text">Notification</span>
+        </div>
+
+    </div>
+
+    <script>
+        // =========================================================================
+        // EASY CLIENT CONFIGURATION (Edit ONLY this section for new clients!)
+        // =========================================================================
+        const STORE_NAME = "i-CON Store";
+        const STORE_WHATSAPP_NUMBER = "917510733537"; // Format: 91 + 10-digit number
+        const DELIVERY_FEE = 60;
+
+        const PRODUCTS = [
+            {
+                id: 1,
+                nameEn: "Pastel Embroidered Kurti Set",
+                nameMl: "പേസ്റ്റൽ എംബ്രോയ്ഡറി കുർത്തി സെറ്റ്",
+                variant: "Size: M, L, XL",
+                price: 899,
+                mrp: 1299,
+                category: "dresses",
+                badge: "Trending",
+                badgeColor: "bg-pink-100 text-pink-800",
+                visualBg: "from-pink-100 to-rose-200 text-rose-700",
+                emoji: "👗"
+            },
+            {
+                id: 2,
+                nameEn: "Classic Rose Gold Analog Watch",
+                nameMl: "റോസ് ഗോൾഡ് അനലോഗ് വാച്ച്",
+                variant: "Water Resistant • 1 Yr Warranty",
+                price: 1299,
+                mrp: 1999,
+                category: "watches",
+                badge: "Bestseller",
+                badgeColor: "bg-amber-100 text-amber-800",
+                visualBg: "from-amber-100 to-orange-200 text-amber-800",
+                emoji: "⌚"
+            },
+            {
+                id: 3,
+                nameEn: "Pro Wireless Earbuds ANC",
+                nameMl: "പ്രോ വയർലെസ്സ് ഇയർബഡ്‌സ്",
+                variant: "40Hr Playtime • Deep Bass",
+                price: 1499,
+                mrp: 2499,
+                category: "gadgets",
+                badge: "Hot Deal",
+                badgeColor: "bg-blue-100 text-blue-800",
+                visualBg: "from-slate-100 to-blue-200 text-slate-800",
+                emoji: "🎧"
+            },
+            {
+                id: 4,
+                nameEn: "Vitamin C Glow Face Serum",
+                nameMl: "വൈറ്റമിൻ സി ഗ്ലോ ഫേസ് സെറം",
+                variant: "30ml • All Skin Types",
+                price: 449,
+                mrp: 699,
+                category: "beauty",
+                badge: "100% Organic",
+                badgeColor: "bg-emerald-100 text-emerald-800",
+                visualBg: "from-emerald-100 to-teal-200 text-emerald-800",
+                emoji: "✨"
+            },
+            {
+                id: 5,
+                nameEn: "Men's Casual Linen Shirt",
+                nameMl: "മെൻസ് കാഷ്വൽ ലിനൻ ഷർട്ട്",
+                variant: "Olive Green • M, L, XL",
+                price: 749,
+                mrp: 1199,
+                category: "dresses",
+                badge: "New Arrival",
+                badgeColor: "bg-purple-100 text-purple-800",
+                visualBg: "from-lime-100 to-emerald-200 text-emerald-900",
+                emoji: "👔"
+            },
+            {
+                id: 6,
+                nameEn: "Smart Fitness Band Series 8",
+                nameMl: "സ്മാർട്ട് ഫിറ്റ്നസ് ബാൻഡ് സീരീസ് 8",
+                variant: "AMOLED Display • Call Alert",
+                price: 1199,
+                mrp: 1899,
+                category: "gadgets",
+                badge: "Limited Stock",
+                badgeColor: "bg-red-100 text-red-700",
+                visualBg: "from-indigo-100 to-purple-200 text-indigo-800",
+                emoji: "📟"
+            }
+        ];
+        // =========================================================================
+
+        // App State
+        let cart = {};
+        let currentCategory = 'all';
+        let deliveryType = 'delivery';
+
+        // Render Product Cards
+        function renderProducts() {
+            const listContainer = document.getElementById('product-list');
+            listContainer.innerHTML = '';
+
+            const filtered = currentCategory === 'all' 
+                ? PRODUCTS 
+                : PRODUCTS.filter(p => p.category === currentCategory);
+
+            filtered.forEach(item => {
+                const qty = cart[item.id] || 0;
+
+                const card = document.createElement('div');
+                card.className = `p-3.5 rounded-2xl border transition-all duration-200 flex items-center gap-3.5 ${
+                    qty > 0 ? 'border-[#059669] bg-[#ecfdf5]/50 shadow-sm' : 'border-gray-100 bg-white shadow-xs hover:border-gray-200'
+                }`;
+
+                card.innerHTML = `
+                    <!-- Aesthetic Gradient Product Visual -->
+                    <div class="w-18 h-20 w-[72px] rounded-2xl bg-gradient-to-br ${item.visualBg} flex flex-col items-center justify-center shrink-0 shadow-inner relative">
+                        <span class="text-3xl drop-shadow-xs">${item.emoji}</span>
+                    </div>
+
+                    <!-- Product Info -->
+                    <div class="flex-1 min-w-0">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded-md ${item.badgeColor}">${item.badge}</span>
+                            <span class="text-[10px] text-gray-400 truncate">${item.variant}</span>
+                        </div>
+                        <h3 class="text-sm font-bold text-gray-900 leading-snug truncate">${item.nameEn}</h3>
+                        <p class="text-xs font-ml text-gray-500 truncate mt-0.5">${item.nameMl}</p>
+                        
+                        <div class="flex items-center justify-between mt-2.5">
+                            <div class="flex items-baseline gap-1.5">
+                                <span class="text-sm font-extrabold text-[#064e3b]">₹${item.price}</span>
+                                <span class="text-[11px] text-gray-400 line-through">₹${item.mrp}</span>
+                            </div>
+
+                            <!-- Interactive Quantity Controls -->
+                            ${qty === 0 ? `
+                                <button type="button" onclick="updateQty(${item.id}, 1)" class="px-3.5 py-1.5 rounded-xl bg-[#ecfdf5] text-[#064e3b] hover:bg-[#059669] hover:text-white font-bold text-xs border border-emerald-200 transition active:scale-95">
+                                    + ADD
+                                </button>
+                            ` : `
+                                <div class="flex items-center bg-[#064e3b] text-white rounded-xl p-0.5 shadow-xs">
+                                    <button type="button" onclick="updateQty(${item.id}, -1)" class="w-7 h-7 flex items-center justify-center rounded-lg hover:bg-emerald-800 active:scale-90 transition">
+                                        <i class="fa-solid fa-minus text-xs"></i>
+                                    </button>
+                                    <span class="w-7 text-center text-xs font-bold">${qty}</span>
+                                    <button type="button" onclick="updateQty(${item.id}, 1)" class="w-7 h-7 flex items-center justify-center rounded-lg hover:bg-emerald-800 active:scale-90 transition">
+                                        <i class="fa-solid fa-plus text-xs"></i>
+                                    </button>
+                                </div>
+                            `}
+                        </div>
+                    </div>
+                `;
+                listContainer.appendChild(card);
+            });
+        }
+
+        // Category Filter
+        function filterCategory(cat, btnElement) {
+            currentCategory = cat;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                btn.classList.remove('bg-[#064e3b]', 'text-white', 'font-semibold', 'shadow-xs');
+                btn.classList.add('bg-gray-100', 'text-gray-600', 'font-medium');
+            });
+            btnElement.classList.remove('bg-gray-100', 'text-gray-600', 'font-medium');
+            btnElement.classList.add('bg-[#064e3b]', 'text-white', 'font-semibold', 'shadow-xs');
+            renderProducts();
+        }
+
+        // Update Cart Quantities
+        function updateQty(id, change) {
+            const current = cart[id] || 0;
+            const next = current + change;
+            if (next <= 0) {
+                delete cart[id];
+            } else {
+                cart[id] = next;
+            }
+            renderProducts();
+            updateCartBar();
+        }
+
+        // Calculate Cart Totals
+        function getCartSummary() {
+            let totalItems = 0;
+            let subtotal = 0;
+            let itemsList = [];
+
+            for (const [idStr, qty] of Object.entries(cart)) {
+                const product = PRODUCTS.find(p => p.id === parseInt(idStr));
+                if (product) {
+                    totalItems += qty;
+                    const itemTotal = product.price * qty;
+                    subtotal += itemTotal;
+                    itemsList.push({ ...product, qty, itemTotal });
+                }
+            }
+            return { totalItems, subtotal, itemsList };
+        }
+
+        // Update Floating Bottom Bar
+        function updateCartBar() {
+            const { totalItems, subtotal } = getCartSummary();
+            const bar = document.getElementById('bottom-cart-bar');
+            
+            document.getElementById('cart-badge-count').innerText = totalItems;
+            document.getElementById('cart-total-amount').innerText = subtotal;
+
+            if (totalItems > 0) {
+                bar.classList.remove('translate-y-full');
+            } else {
+                bar.classList.add('translate-y-full');
+            }
+        }
+
+        // Modal Controls
+        function openCheckoutModal() {
+            document.getElementById('checkout-modal').classList.remove('hidden');
+            updateLiveBill();
+        }
+
+        function closeCheckoutModal() {
+            document.getElementById('checkout-modal').classList.add('hidden');
+        }
+
+        function setDeliveryType(type) {
+            deliveryType = type;
+            const btnDelivery = document.getElementById('btn-home-delivery');
+            const btnPickup = document.getElementById('btn-store-pickup');
+            const addrFields = document.getElementById('address-fields');
+
+            if (type === 'delivery') {
+                btnDelivery.className = "p-3 rounded-xl border-2 border-[#059669] bg-[#ecfdf5] text-left transition";
+                btnDelivery.querySelector('i').className = "fa-solid fa-truck-fast text-[#059669]";
+                
+                btnPickup.className = "p-3 rounded-xl border-2 border-gray-200 bg-white text-left transition";
+                btnPickup.querySelector('i').className = "fa-solid fa-store text-gray-400";
+                
+                addrFields.classList.remove('hidden');
+            } else {
+                btnPickup.className = "p-3 rounded-xl border-2 border-[#059669] bg-[#ecfdf5] text-left transition";
+                btnPickup.querySelector('i').className = "fa-solid fa-store text-[#059669]";
+                
+                btnDelivery.className = "p-3 rounded-xl border-2 border-gray-200 bg-white text-left transition";
+                btnDelivery.querySelector('i').className = "fa-solid fa-truck-fast text-gray-400";
+                
+                addrFields.classList.add('hidden');
+            }
+            updateLiveBill();
+        }
+
+        // Format WhatsApp Order Message
+        function generateBillString() {
+            const { subtotal, itemsList } = getCartSummary();
+            const delCharge = deliveryType === 'delivery' ? DELIVERY_FEE : 0;
+            const grandTotal = subtotal + delCharge;
+
+            const name = document.getElementById('cust-name').value.trim() || "[Customer Name]";
+            const phone = document.getElementById('cust-phone').value.trim() || "[Phone Number]";
+            const address = document.getElementById('cust-address').value.trim() || "[Delivery Address]";
+            const pincode = document.getElementById('cust-pincode').value.trim();
+
+            const orderId = Math.floor(1000 + Math.random() * 9000);
+
+            let bill = `🛍️ *NEW ORDER - ${STORE_NAME}*\n`;
+            bill += `Order ID: #IC-${orderId}\n`;
+            bill += `------------------------\n`;
+            
+            itemsList.forEach((item, index) => {
+                bill += `${index + 1}. ${item.nameEn}\n`;
+                bill += `   ${item.qty} x ₹${item.price} = *₹${item.itemTotal}*\n`;
+            });
+
+            bill += `------------------------\n`;
+            bill += `Subtotal: ₹${subtotal}\n`;
+            bill += `Delivery (${deliveryType === 'delivery' ? 'Home Delivery' : 'Store Pickup'}): ${delCharge === 0 ? 'FREE' : '₹' + delCharge}\n`;
+            bill += `*GRAND TOTAL: ₹${grandTotal}*\n`;
+            bill += `------------------------\n`;
+            bill += `👤 *Name:* ${name}\n`;
+            bill += `📞 *Phone:* ${phone}\n`;
+            
+            if (deliveryType === 'delivery') {
+                bill += `📍 *Address:* ${address}${pincode ? ' - ' + pincode : ''}\n`;
+            } else {
+                bill += `🏪 *Mode:* Store Pickup\n`;
+            }
+            
+            bill += `\n_Please share payment details to confirm order._`;
+            return bill;
+        }
+
+        function updateLiveBill() {
+            document.getElementById('whatsapp-bill-preview').textContent = generateBillString();
+        }
+
+        // Toast Helper
+        function showToast(message) {
+            const toast = document.getElementById('toast-msg');
+            document.getElementById('toast-text').innerText = message;
+            toast.classList.remove('opacity-0');
+            setTimeout(() => {
+                toast.classList.add('opacity-0');
+            }, 3000);
+        }
+
+        // Copy Bill
+        function copyBillText() {
+            const billText = document.getElementById('whatsapp-bill-preview').textContent;
+            const tempArea = document.createElement('textarea');
+            tempArea.value = billText;
+            document.body.appendChild(tempArea);
+            tempArea.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempArea);
+            showToast("Bill copied! (ബിൽ കോപ്പി ചെയ്തു)");
+        }
+
+        // Send Order to WhatsApp
+        function sendOrderOnWhatsApp() {
+            const name = document.getElementById('cust-name').value.trim();
+            const phone = document.getElementById('cust-phone').value.trim();
+            const address = document.getElementById('cust-address').value.trim();
+
+            if (!name || !phone) {
+                showToast("ദയവായി പേരും ഫോൺ നമ്പറും നൽകുക!");
+                document.getElementById('cust-name').focus();
+                return;
+            }
+
+            if (deliveryType === 'delivery' && !address) {
+                showToast("ദയവായി ഡെലിവറി വിലാസം നൽകുക!");
+                document.getElementById('cust-address').focus();
+                return;
+            }
+
+            const finalBill = document.getElementById('whatsapp-bill-preview').textContent;
+            const encodedText = encodeURIComponent(finalBill);
+            const whatsappUrl = `https://wa.me/${STORE_WHATSAPP_NUMBER}?text=${encodedText}`;
+
+            showToast("Opening WhatsApp with your bill...");
+            setTimeout(() => {
+                window.open(whatsappUrl, '_blank');
+            }, 350);
+        }
+
+        // Initialize on Window Load
+        window.onload = function() {
+            document.getElementById('header-store-name').innerText = STORE_NAME;
+            renderProducts();
+            // Pre-select 1st item so floating cart bar is immediately visible on load
+            updateQty(1, 1);
+        };
+    </script>
+</body>
+</html>
